@@ -2,7 +2,7 @@ var USERS =
 {
     admin: { password: "admin123", role: "admin", page: "pages/admin.html" },
     cook: { password: "cook123", role: "cook", page: "pages/recipes.html" },
-    health: { password: "health123", role: "health", page: "pages/health-dashboard.html" },
+    health: { password: "health123", role: "health", page: "health/index.php" },
     student: { password: "student123", role: "student", page: "pages/student.html" }
 };
 var usernameBox = document.getElementById("usernameBox");
