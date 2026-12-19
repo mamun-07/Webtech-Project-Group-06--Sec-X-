@@ -1,4 +1,3 @@
-
 var calories = document.getElementById("calories");
 var protein = document.getElementById("protein");
 var carbs = document.getElementById("carbs");
