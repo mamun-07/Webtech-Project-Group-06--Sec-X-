@@ -1,0 +1,66 @@
+/* Small shared styles for server-rendered forms and status messages. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #24312b; background: #f7faf7; }
+a { color: #287a48; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+.project-notice { max-width: 1100px; margin: 16px auto; padding: 12px 16px; border-radius: 8px; background: #e8f5e9; color: #205d37; }
+.project-notice.error { background: #fdebea; color: #9c2720; }
+.project-notice.success { background: #e8f5e9; color: #205d37; }
+.project-notice.compact { margin: 10px 0; }
+.app-logout { display: inline-block; border: 0; background: transparent; color: inherit; text-decoration: none; padding: 0; }
+.inline-form { display: inline; }
+.table-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.table-actions button, .small-button { border: 0; border-radius: 6px; padding: 7px 10px; background: #e9efe9; color: #2c573a; }
+.table-actions .danger, .danger { background: #fdebea; color: #a32923; }
+.table-actions .good { background: #e4f2e8; color: #25643b; }
+.project-table { width: 100%; border-collapse: collapse; background: white; }
+.project-table th, .project-table td { text-align: left; padding: 12px; border-bottom: 1px solid #e7ece8; vertical-align: middle; }
+.project-table th { color: #42544a; background: #f4f7f4; }
+.project-table tr:last-child td { border-bottom: 0; }
+.form-panel, .setup-box { max-width: 900px; margin: 25px auto; background: #fff; padding: 24px; border-radius: 12px; box-shadow: 0 5px 22px rgba(29,60,40,.07); }
+.setup-box { max-width: 550px; margin: 6vh auto; }
+.setup-box label, .form-panel label { display: block; font-weight: 600; margin: 12px 0 6px; }
+.setup-box input, .form-panel input, .form-panel textarea, .form-panel select { width: 100%; padding: 10px 12px; border: 1px solid #ccd8ce; border-radius: 7px; background: #fff; }
+.setup-box .btn-link { display: inline-block; padding: 11px 16px; border-radius: 7px; background: #287a48; color: white; text-decoration: none; }
+.setup-box .btn { margin-top: 14px; }
+.card-image img, .summary-image img { width: 100%; height: 100%; object-fit: cover; }
+.summary-image { overflow: hidden; }
+.detail-heading { display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
+.owner-note, .muted { color: #65766b; }
+.recipe-meta { display:flex; gap:12px; flex-wrap:wrap; color:#5f6d63; font-size: .93rem; }
+.action-line { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-top:14px; }
+.action-line button { border:0; border-radius:7px; padding:9px 13px; }
+.recipe-form textarea { min-height:110px; }
+.filter-bar { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:15px 0; }
+.filter-bar input, .filter-bar select { border:1px solid #d4ddd5; border-radius:8px; padding:10px; }
+.meal-form, .shopping-form, .health-form { background:#fff; border-radius:12px; padding:18px; margin:16px 0; box-shadow:0 4px 16px rgba(29,60,40,.05); }
+.meal-form .form-row, .health-form .form-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; align-items:end; }
+.meal-form label, .health-form label, .shopping-form label { display:block; font-weight:600; margin-bottom:6px; }
+.meal-form input, .meal-form select, .health-form input, .health-form select, .shopping-form input, .shopping-form select { width:100%; border:1px solid #cdd9cf; border-radius:7px; padding:10px; background:#fff; }
+.shopping-row { display:flex; align-items:center; gap:8px; }
+.checked-item { text-decoration:line-through; opacity:.6; }
+.empty-state { padding:20px; border-radius:8px; background:#f0f5f0; color:#58665d; }
+.goal-note { background:#fff8e7; padding:12px 16px; border-radius:8px; color:#6b5720; }
+button:focus, a:focus, input:focus, select:focus, textarea:focus { outline: 3px solid rgba(59,141,83,.24); outline-offset:1px; }
+@media (max-width:700px) { .project-table th,.project-table td { padding:8px 6px; font-size:.88rem; } .form-panel,.setup-box { margin:14px; padding:18px; } }
+.student-page, .shopping-page { max-width: 1180px; margin: 0 auto; padding: 22px; }
+.student-page .tablewrap, .shopping-page .tablewrap { overflow-x: auto; margin: 20px 0; }
+.shopping-fields { display:grid; grid-template-columns:2fr 1fr 1fr auto; gap:12px; align-items:end; }
+.shopping-fields label { display:block; font-weight:600; }
+.shopping-fields input,.shopping-fields select { width:100%; border:1px solid #cdd9cf; border-radius:7px; padding:10px; }
+@media (max-width:700px) { .shopping-fields { grid-template-columns:1fr 1fr; } }
+.student-page, .shopping-page { max-width: 1180px; margin: 0 auto; padding: 22px; }
+.student-page .tablewrap, .shopping-page .tablewrap { overflow-x: auto; margin: 20px 0; }
+.shopping-fields { display:grid; grid-template-columns:2fr 1fr 1fr auto; gap:12px; align-items:end; }
+.shopping-fields label { display:block; font-weight:600; }
+.shopping-fields input,.shopping-fields select { width:100%; border:1px solid #cdd9cf; border-radius:7px; padding:10px; }
+@media (max-width:700px) { .shopping-fields { grid-template-columns:1fr 1fr; } }
+.health-progress-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px; }
+.health-progress-item { padding:14px; border:1px solid #e5ece5; border-radius:10px; background:#fff; }
+.health-progress-label { display:flex; justify-content:space-between; gap:8px; margin-bottom:8px; color:#42544a; }
+.health-progress-item progress { width:100%; height:14px; accent-color:#3b8d53; }
+.health-recipe-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px; }
+.health-recipe-card { overflow:hidden; border:1px solid #e5ece5; border-radius:12px; padding:14px; background:#fff; box-shadow:0 3px 12px rgba(29,60,40,.05); }
+.health-recipe-card img { width:100%; height:145px; object-fit:cover; border-radius:8px; }
+.health-recipe-card h3 { margin:12px 0 6px; }

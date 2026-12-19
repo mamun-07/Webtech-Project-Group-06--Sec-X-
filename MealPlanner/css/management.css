@@ -1,0 +1,284 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #fbfbf7;
+  color: #17251f;
+  font: 15px Arial, sans-serif;
+  line-height: 1.45;
+}
+h1, h2, p {
+  margin: 0;
+}
+a {
+  color: #17251f;
+  text-decoration: none;
+}
+button, input, select {
+  font: 15px Arial, sans-serif;
+  color: #17251f;
+}
+:focus-visible {
+  outline: 3px solid #e5a514;
+  outline-offset: 3px;
+}
+.topbar {
+  background: #fff;
+  border-bottom: 1px solid #d8ded9;
+}
+.inner, .brand, .links, .account, .heading, .actions {
+  display: flex;
+  align-items: center;
+}
+.inner, .page {
+  max-width: 1460px;
+  margin: 0 auto;
+}
+.inner {
+  min-height: 70px;
+  padding: 8px 24px;
+  gap: 16px;
+}
+.brand {
+  gap: 8px;
+  color: #2f5d50;
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.brand img {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+}
+.links {
+  gap: 6px;
+  padding-left: 14px;
+  border-left: 2px solid #c8cfca;
+}
+.links a {
+  position: relative;
+  padding: 8px 13px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.links .selected {
+  background: #2f5d50;
+  color: #fff;
+}
+.links .selected::after {
+  position: absolute;
+  right: 5px;
+  bottom: -7px;
+  left: 5px;
+  height: 4px;
+  border-radius: 4px;
+  background: #f6b72e;
+  content: "";
+}
+.account {
+  gap: 10px;
+  margin-left: auto;
+}
+.name {
+  padding-right: 12px;
+  border-right: 2px solid #c8cfca;
+  color: #204a3b;
+  font-size: 14px;
+  font-weight: 700;
+}
+.icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 50%;
+  background: #2f5d50;
+}
+.emoji {
+  font-size: 20px;
+  line-height: 1;
+  filter: grayscale(100%) brightness(0) invert(1);
+}
+.logout {
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #f6b72e;
+  font-size: 14px;
+  font-weight: 700;
+}
+.logout:hover {
+  background: #e8a91c;
+}
+.page {
+  padding: 14px 24px 8px;
+}
+.intro {
+  margin: 0 4px 12px;
+}
+.intro h1 {
+  margin-bottom: 4px;
+  color: #14271f;
+  font-size: 40px;
+}
+.intro p {
+  color: #283638;
+  font-size: 17px;
+}
+.users, .approvals, .recipes {
+  overflow: hidden;
+  margin-bottom: 12px;
+  border: 1px solid #e0e4e1;
+  border-radius: 14px;
+  background: #fff;
+}
+.recipes {
+  margin-bottom: 0;
+}
+.heading {
+  min-height: 38px;
+  padding: 6px 14px;
+  background: #356c58;
+  color: #fff;
+}
+.heading h2 {
+  font-size: 17px;
+}
+.filters {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 12px;
+  padding: 8px 12px;
+}
+.search {
+  position: relative;
+}
+.glass {
+  position: absolute;
+  top: 9px;
+  left: 12px;
+  font-size: 16px;
+}
+.filters input, .filters select {
+  width: 100%;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid #cfd5d2;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 14px;
+}
+.filters input {
+  padding-left: 38px;
+}
+.tablewrap {
+  overflow-x: auto;
+}
+.table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: left;
+}
+.table th, .table td {
+  padding: 5px 10px;
+  border: 1px solid #e1e5e7;
+  font-size: 14px;
+}
+.table th {
+  background: #f7f8f7;
+}
+.table th:last-child,
+.table td:last-child {
+  width: 210px;
+  text-align: right;
+  white-space: nowrap;
+}
+.active, .suspended {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.active {
+  background: #d7f5dc;
+  color: #155f31;
+}
+.suspended {
+  background: #fce0de;
+  color: #a52c22;
+}
+.users button, .approvals button, .recipes button {
+  min-width: 86px;
+  min-height: 30px;
+  margin-right: 6px;
+  padding: 0 9px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.users button:last-child,
+.approvals button:last-child,
+.recipes button:last-child {
+  margin-right: 0;
+}
+.suspend {
+  background: #f6b72e;
+}
+.activate, .approve {
+  background: #356c58;
+  color: #fff;
+}
+.users .delete, .approvals .reject, .recipes .remove {
+  border-color: #e4473f;
+  background: #fff;
+  color: #d52f27;
+}
+.recipes .view {
+  border-color: #6b9b86;
+  background: #fff;
+  color: #356c58;
+}
+.requests {
+  padding: 0 12px;
+}
+.request {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1.5fr 210px;
+  align-items: center;
+  gap: 10px;
+  min-height: 38px;
+  padding: 4px 8px;
+  border-bottom: 1px solid #e2e6e4;
+  font-size: 14px;
+}
+.request:last-child {
+  border-bottom: 0;
+}
+.actions {
+  justify-content: flex-end;
+  gap: 6px;
+}
+.actions button {
+  min-width: 86px;
+  margin: 0;
+}
+.toast {
+  display: none;
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 5;
+  width: 420px;
+  max-width: calc(100% - 32px);
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #173d30;
+  color: #fff;
+  font-size: 14px;
+}
