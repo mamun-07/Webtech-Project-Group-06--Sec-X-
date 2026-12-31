@@ -6,14 +6,14 @@ include "../../Controller/ManagementController.php";
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Management Panel | Recipe Book &amp; Meal Planner</title>
+  <title>Management Panel | Recipe Book & Meal Planner</title>
   <link rel="stylesheet" href="../../CSS/management.css">
 </head>
 <body>
   <div class="topbar">
     <div class="inner">
       <a class="brand" href="Admin.php">
-        <img src="../../images/logo.png" alt="logo"> Recipe Book &amp; Meal Planner
+        <img src="../../images/logo.png" alt="logo"> Recipe Book & Meal Planner
       </a>
       <div class="links">
         <a href="Admin.php">Dashboard</a>
