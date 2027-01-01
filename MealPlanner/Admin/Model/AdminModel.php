@@ -1,6 +1,6 @@
 <?php
 // MODEL: everything the Admin needs (users and recipes)
-require_once __DIR__ . "/db.php";
+require_once __DIR__ . "/../../db.php";
 
 class AdminModel extends Database
 {

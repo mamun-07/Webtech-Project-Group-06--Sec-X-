@@ -7,13 +7,13 @@ include "../../Controller/ManagementController.php";
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Management Panel | Recipe Book & Meal Planner</title>
-  <link rel="stylesheet" href="../../CSS/management.css">
+  <link rel="stylesheet" href="../css/management.css">
 </head>
 <body>
   <div class="topbar">
     <div class="inner">
       <a class="brand" href="Admin.php">
-        <img src="../../images/logo.png" alt="logo"> Recipe Book & Meal Planner
+        <img src="../../../logo.png" alt="logo"> Recipe Book & Meal Planner
       </a>
       <div class="links">
         <a href="Admin.php">Dashboard</a>
@@ -144,6 +144,6 @@ include "../../Controller/ManagementController.php";
   </div>
 
   <div class="toast" id="toast"><?php echo htmlspecialchars($message); ?></div>
-  <script src="../../js/management.js"></script>
+  <script src="../js/management.js"></script>
 </body>
 </html>
