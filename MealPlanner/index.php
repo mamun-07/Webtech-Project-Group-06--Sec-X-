@@ -1,4 +1,4 @@
 <?php
-header("Location: View/page/Login.php");
+header("Location: Admin/View/pages/Login.php");
 exit();
 ?>

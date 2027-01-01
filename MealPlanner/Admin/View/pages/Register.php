@@ -7,13 +7,13 @@ include "../../Controller/RegisterController.php";
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Register | Recipe Book & Meal Planner</title>
- <link rel="stylesheet" href="../../css/register.css">
+ <link rel="stylesheet" href="../css/register.css">
 </head>
 <body>
   <div class="split">
     <div class="form">
       <div class="brand">
-        <img src="../../images/logo.png" alt="" width="56">
+        <img src="../../../logo.png" alt="" width="56">
         <h3> | Recipe Book & Meal Planner</h3>
       </div>
 

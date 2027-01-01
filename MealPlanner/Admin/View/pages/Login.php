@@ -7,13 +7,13 @@ include "../../Controller/LoginController.php";
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Log in | Recipe Book & Meal Planner</title>
-  <link rel="stylesheet" href="../../css/login.css">
+ <link rel="stylesheet" href="../css/login.css">
 </head>
 <body class="login-page">
   <div class="split">
     <div class="form">
       <div class="brand">
-        <img src="../../images/logo.png" alt="Recipe Book logo" width="56">
+        <img src="../../../logo.png" alt="Recipe Book logo" width="56">
         <h3> | Recipe Book & Meal Planner</h3>
       </div>
 

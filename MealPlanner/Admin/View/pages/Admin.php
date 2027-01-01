@@ -7,14 +7,13 @@ include "../../Controller/AdminController.php";
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Admin Dashboard | Recipe Book & Meal Planner</title>
-  <link rel="stylesheet" href="../../CSS/admin.css">
+  <link rel="stylesheet" href="../css/admin.css">
 </head>
 <body>
   <div class="topbar">
     <div class="inner">
       <a class="brand" href="Admin.php">
-        <img src="../../images/logo.png" alt="Recipe Book & Meal Planner logo">Recipe Book & Meal Planner
-      </a>
+        <img src="../../../logo.png" alt="Recipe Book & Meal Planner logo">Recipe Book & Meal Planner
       <div class="links">
         <a class="selected" href="Admin.php">Dashboard</a>
         <a href="Management.php">Management</a>

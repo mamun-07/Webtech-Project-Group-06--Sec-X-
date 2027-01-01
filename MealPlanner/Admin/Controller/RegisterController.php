@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . "/../Model/db.php";
+require_once __DIR__ . "/../../db.php";
 
 $name = $username = $email = $role = "";
 $nameErr = $usernameErr = $emailErr = $roleErr = $passwordErr = $confirmErr = $message = "";
