@@ -2,6 +2,19 @@
 require_once __DIR__ . "/../../db.php";
 session_start();
 
+$pages = [
+    "admin"   => "Admin.php",
+    "cook"    => "",
+    "student" => "",
+    "health"  => ""
+];
+
+if (!empty($_SESSION["loged_in"]) && !empty($pages[$_SESSION["role"]]))
+{
+    header("Location: " . $pages[$_SESSION["role"]]);
+    exit();
+}
+
 $username = $_COOKIE["remember_username"] ?? "";
 $usernameErr = $passwordErr = $message = "";
 
@@ -33,7 +46,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST")
         {
             $message = "Your account is suspended";
         }
-        elseif ($user["role"] != "admin")
+        elseif ($pages[$user["role"]] == "")
         {
             $message = "Your page is not ready yet";
         }
@@ -48,15 +61,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST")
 
             if (isset($_POST["remember"]))
             {
-                setcookie("remember_username", $username, time() + 86400, "/");
+                setcookie("remember_username", $username, time() + 86400, "/", "", false, true);
             }
             else
             {
                 setcookie("remember_username", "", time() - 3600, "/");
             }
 
-             header("Location: Admin.php");
-            exit();
+            header("Location: " . $pages[$user["role"]]);
             exit();
         }
     }
