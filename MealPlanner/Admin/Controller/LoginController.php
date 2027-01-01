@@ -2,19 +2,6 @@
 require_once __DIR__ . "/../../db.php";
 session_start();
 
-$pages = [
-    "admin"   => "Admin.php",
-    "cook"    => "",
-    "student" => "",
-    "health"  => ""
-];
-
-if (!empty($_SESSION["loged_in"]) && !empty($pages[$_SESSION["role"]]))
-{
-    header("Location: " . $pages[$_SESSION["role"]]);
-    exit();
-}
-
 $username = $_COOKIE["remember_username"] ?? "";
 $usernameErr = $passwordErr = $message = "";
 
@@ -46,10 +33,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST")
         {
             $message = "Your account is suspended";
         }
-        elseif ($pages[$user["role"]] == "")
-        {
-            $message = "Your page is not ready yet";
-        }
         else
         {
             session_regenerate_id(true);
@@ -61,14 +44,29 @@ if ($_SERVER["REQUEST_METHOD"] == "POST")
 
             if (isset($_POST["remember"]))
             {
-                setcookie("remember_username", $username, time() + 86400, "/", "", false, true);
+                setcookie("remember_username", $username, time() + 86400, "/");
             }
             else
             {
                 setcookie("remember_username", "", time() - 3600, "/");
             }
 
-            header("Location: " . $pages[$user["role"]]);
+            if ($user["role"] == "admin")
+            {
+                header("Location: Admin.php");
+            }
+            elseif ($user["role"] == "cook")
+            {
+                header("Location: ../../../Cook/View/pages/Recipes.php");
+            }
+            elseif ($user["role"] == "student")
+            {
+                header("Location: ../../../Student/View/pages/Student.php");
+            }
+            else
+            {
+                header("Location: ../../../Health_user/View/pages/Health.php");
+            }
             exit();
         }
     }
